@@ -117,3 +117,5 @@ You can present this as:
 - Add text-to-speech playback for the translated text
 - Save recent translations to a local history list
 - Add a dark/light theme toggle
+- ## Live Demo
+- https://effervescent-biscotti-c45100.netlify.app/
